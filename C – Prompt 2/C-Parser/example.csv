@@ -1,0 +1,7 @@
+name,age,email,active
+John Doe,30,john.doe@example.com,true
+Jane Smith,25,jane.smith@example.com,true
+Bob Johnson,abc,bob@invalid,false
+Alice Brown,35,alice.brown@example.com,true
+Charlie Wilson,,charlie@example.com,false
+David Lee,40,invalid-email,true

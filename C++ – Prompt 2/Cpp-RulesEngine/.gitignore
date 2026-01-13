@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.o
+*.exe
+rules_engine
+rules_engine.exe
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

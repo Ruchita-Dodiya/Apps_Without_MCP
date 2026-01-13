@@ -1,0 +1,6 @@
+{"name":"John Doe","age":"30","email":"john.doe@example.com","active":"true"}
+{"name":"Jane Smith","age":"25","email":"jane.smith@example.com","active":"true"}
+{"name":"Bob Johnson","age":"abc","email":"bob@invalid","active":"false"}
+{"name":"Alice Brown","age":"35","email":"alice.brown@example.com","active":"true"}
+{"name":"Charlie Wilson","age":"","email":"charlie@example.com","active":"false"}
+{"name":"David Lee","age":"40","email":"invalid-email","active":"true"}

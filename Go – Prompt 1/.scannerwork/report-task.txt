@@ -1,0 +1,6 @@
+projectKey=go1
+serverUrl=http://localhost:9000
+serverVersion=9.9.8.100196
+dashboardUrl=http://localhost:9000/dashboard?id=go1
+ceTaskId=AZu18ygBwxmXq_Wk16Cv
+ceTaskUrl=http://localhost:9000/api/ce/task?id=AZu18ygBwxmXq_Wk16Cv

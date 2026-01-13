@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.o
+*.exe
+resource_manager
+resource_manager.exe
+
+# Generated files
+test_output.txt
+managed_file*.txt
+temp.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

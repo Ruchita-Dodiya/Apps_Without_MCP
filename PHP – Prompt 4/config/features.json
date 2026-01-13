@@ -1,0 +1,39 @@
+{
+  "new_feature": {
+    "enabled": true,
+    "description": "New feature flag for testing",
+    "rules": {
+      "enabled": true,
+      "percentage": 50,
+      "environments": ["development", "staging"]
+    }
+  },
+  "beta_feature": {
+    "enabled": false,
+    "description": "Beta feature in development",
+    "rules": {
+      "enabled": false
+    }
+  },
+  "premium_feature": {
+    "enabled": true,
+    "description": "Premium feature for specific users",
+    "rules": {
+      "enabled": true,
+      "roles": ["admin", "premium"],
+      "users": [1, 2, 3]
+    }
+  },
+  "gradual_rollout": {
+    "enabled": true,
+    "description": "Feature with gradual rollout",
+    "rules": {
+      "enabled": true,
+      "percentage": 25,
+      "date_range": {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "example/webhook-verifier",
+    "description": "PHP service for receiving and verifying webhooks from external systems",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

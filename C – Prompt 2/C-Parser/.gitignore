@@ -1,0 +1,21 @@
+# Build artifacts
+*.o
+*.exe
+parser
+parser.exe
+
+# Output files
+*.log
+results.txt
+output.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

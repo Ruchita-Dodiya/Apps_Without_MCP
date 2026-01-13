@@ -1,0 +1,7 @@
+# Schema definition file
+# Format: name:type:required
+# Types: string, int, float, bool
+name:string:true
+age:int:true
+email:string:true
+active:bool:false

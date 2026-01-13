@@ -1,0 +1,8 @@
+# Loan Approval Rules Configuration
+# Format: name:value,field:value,type:value,operator:value,target:value,description:value
+
+name:age_check,type:comparison,field:age,operator:>=,target:21,description:Applicant must be at least 21 years old
+name:income_check,type:comparison,field:income,operator:>=,target:30000,description:Annual income must be at least $30,000
+name:credit_score_check,type:comparison,field:credit_score,operator:>=,target:650,description:Credit score must be at least 650
+name:employment_check,type:comparison,field:employment_status,operator:==,target:employed,description:Must be currently employed
+name:loan_amount_check,type:comparison,field:loan_amount,operator:<=,target:100000,description:Loan amount cannot exceed $100,000

@@ -1,0 +1,10 @@
+/vendor/
+/.env
+/composer.lock
+*.log
+logs/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

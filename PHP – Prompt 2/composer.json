@@ -1,0 +1,17 @@
+{
+    "name": "example/payment-processor",
+    "description": "PHP backend service for payment processing simulation",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

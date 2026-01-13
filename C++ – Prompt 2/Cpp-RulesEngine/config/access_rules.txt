@@ -1,0 +1,6 @@
+# Access Control Rules Configuration
+
+name:admin_access,type:comparison,field:role,operator:==,target:admin,description:Admin users have full access
+name:business_hours,type:comparison,field:time_of_day,operator:>=,target:9,description:Access allowed from 9 AM
+name:business_hours_end,type:comparison,field:time_of_day,operator:<=,target:17,description:Access allowed until 5 PM
+name:clearance_check,type:comparison,field:clearance_level,operator:>=,target:3,description:Minimum clearance level required is 3
